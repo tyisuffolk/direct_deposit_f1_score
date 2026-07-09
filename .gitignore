@@ -1,0 +1,8 @@
+.env
+keys/
+*.p8
+*.pem
+*.key
+*.pub
+__pycache__/
+*.pyc
