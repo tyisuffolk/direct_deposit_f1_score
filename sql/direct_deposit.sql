@@ -53,7 +53,7 @@ USING (
         LIMIT 10000
     ),
 
-    Classified AS (
+    Classified AS ( 
         SELECT 
             *,
             AI_CLASSIFY(
